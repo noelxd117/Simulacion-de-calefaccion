@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calefacción</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<div class="container">
+
+<body>
+<div class="header">
+  <img src="./imagenes/logo_calefaccion.png" class="logo">
+  <h2>Simulación de Calefacción</h2>
+</div>
+
+
+<label>Temp Min (°C):</label>
+<input id="min" type="number" value="20">
+
+<label>Temp Max (°C):</label>
+<input id="max" type="number" value="25">
+
+<br><br>
+
+<button onclick="iniciar()">Encender</button>
+<button onclick="apagar()">Apagar</button>
+
+<br><br>
+
+<label>Apagado automático (seg):</label>
+<input id="timer" type="number">
+<button onclick="programarApagado()">Programar</button>
+
+<h3>Temperatura actual: <span id="temp">--</span></h3>
+<h3>Estado actual: <span id="estado">--</span></h3>
+<h3>Apagado en: <span id="countdown">--</span></h3>
+
+<img id="imagenCasa" src="./imagenes/house_eco.png" width="300" >
+
+
+<script type="module" src="main.js"></script>
+
+
+
+</body>
+
+</div>
+</html>
